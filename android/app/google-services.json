@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "561265141199",
+    "project_id": "tech-store-44284",
+    "storage_bucket": "tech-store-44284.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561265141199:android:246273acd8ab2ee6b21eba",
+        "android_client_info": {
+          "package_name": "com.ramadan4674.techstore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "561265141199-f8tbcn67kqlbehihjbpqrsll9465t8k3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ramadan4674.techstore",
+            "certificate_hash": "da1fbd7d0975f2b42282477f06c4a4a0c2513c12"
+          }
+        },
+        {
+          "client_id": "561265141199-mncokuofflnru093lahdo14sgklu08v7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEABgB0oSZOM28HdAklCFuSY6y-9f3VyY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "561265141199-mncokuofflnru093lahdo14sgklu08v7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

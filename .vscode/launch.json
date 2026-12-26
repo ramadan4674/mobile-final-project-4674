@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Tech Store - Firebase Cloud",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Tech Store - Local Android",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "preLaunchTask": "Start local authentication",
+      "toolArgs": [
+        "--dart-define=LOCAL_AUTH=true"
+      ]
+    }
+  ]
+}
